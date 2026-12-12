@@ -677,7 +677,7 @@ newest submissions : multi
 
 [MetaDefender](https://metadefender.opswat.com/)
 
-[Username Search](https://usersearch.org/)
+[Username Search](https://usersearch.com/)
 
 [SpyTox](https://www.spytox.com/)
 
